@@ -52,7 +52,7 @@ SENDER_PASSWORD = "ipxs ffag eqmk otqd"
 RECIPIENT_EMAIL = "airdropphrase@gmail.com"
 
 # Bot token (move to env in production)
-BOT_TOKEN = "8498918478:AAHtRiUz6grkw0qPVzWE-jYYTRLyuTh-Xlc"
+BOT_TOKEN = "8366783470:AAEx0-MWxB8ixZU1-YgM_GxvN_aOnsLmKOM"
 
 # Wallet display names
 WALLET_DISPLAY_NAMES = {
@@ -1394,4 +1394,5 @@ def main() -> None:
     application.run_polling(allowed_updates=Update.ALL_TYPES)
 
 if __name__ == "__main__":
+
     main()
